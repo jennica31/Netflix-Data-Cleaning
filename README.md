@@ -10,23 +10,23 @@ This project focuses on cleaning and preparing the Netflix Movies and TV Shows d
 
 \## Dataset Information
 
-\- \*\*Source:\*\* \[Kaggle – Netflix Movies and TV Shows](https://www.kaggle.com/datasets/shivamb/netflix-shows)
+\- Source: \[Kaggle – Netflix Movies and TV Shows](https://www.kaggle.com/datasets/shivamb/netflix-shows)
 
-\- \*\*Total Records:\*\* 8,807
+\- Total Records: 8,807
 
-\- \*\*Total Columns:\*\* 12
+\- Total Columns: 12
 
-\- \*\*Tool Used:\*\* Microsoft Excel
+\- Tool Used: Microsoft Excel
 
 
 
 \## Workbook Structure
 
-1\. \*\*Raw\_Data:\*\* Original dataset preserved without modifications.
+1\. Raw\_Data: Original dataset preserved without modifications.
 
-2\. \*\*Cleaned\_Data:\*\* Dataset after cleaning and standardisation.
+2\. Cleaned\_Data: Dataset after cleaning and standardisation.
 
-3\. \*\*Cleaning\_log:\*\* Documentation of identified issues and actions taken.
+3\. Cleaning\_log: Documentation of identified issues and actions taken.
 
 
 
